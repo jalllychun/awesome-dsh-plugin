@@ -1,0 +1,6 @@
+url: https://github.com/jalllychun/dsh-managed-approval
+name: jalllychun/dsh-managed-approval
+category: workflow
+description:
+  en: "Adds an Approve for me permission preset with a tool-free reviewer for existing approval requests and risk-based review of side-effecting or unknown MCP calls; reviewer failures return to human approval."
+  zh: "新增 Approve for me 权限预设：由无工具 reviewer 代审已有审批及经风险判定提升的副作用或未知 MCP 调用，reviewer 故障时回落人工审批。"
